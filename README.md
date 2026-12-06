@@ -1,4 +1,4 @@
-# typosquat-hunter
+# Typosquat Hunter
 
 Catch look-alike domains of your brand the day they are registered, using the WHOIS Data Center **newly registered domains** feed.
 
