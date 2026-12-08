@@ -10,6 +10,10 @@ newly registered domains from WHOIS Data Center.
 """
 import argparse, csv, datetime as dt, difflib, io, os, sys, urllib.parse, urllib.request, zipfile
 
+_opener = urllib.request.build_opener()
+_opener.addheaders = [("User-Agent", "wdc-typosquat-hunter/0.1")]
+urllib.request.install_opener(_opener)
+
 NRD = "https://api.whoisdatacenter.com/v4/download/nrd"
 LOOK = {"o": "0", "l": "1", "i": "1", "e": "3", "a": "4", "s": "5", "m": "rn", "w": "vv", "d": "cl"}
 KEYS = "qwertyuiop asdfghjkl zxcvbnm".split()
